@@ -1,0 +1,6 @@
+# the 4- and 6-stem split (demucs pulls in torch); ffmpeg must be on PATH
+numpy
+torch
+demucs
+# only for STEMS_ENGINE=hq (in its own venv is fine; demucs not needed there)
+# audio-separator[gpu]
