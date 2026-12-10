@@ -18,7 +18,7 @@ Licence: see LICENSE.md (free to use and copy; not for large companies or AI tra
 
 ## What it looks like in use
 
-This repo makes the numbers. A viewer that draws them is in tv-media-ui (src/main.jsx `MiniCard`,
+This repo makes the numbers. A viewer that draws them is in [tv-media-ui](https://github.com/amrthabit/tv-media-ui) (src/main.jsx `MiniCard`,
 src/native-graphics.jsx `MiniRaster`): one column per frequency band, split into each part's share, coloured
 by part.
 
