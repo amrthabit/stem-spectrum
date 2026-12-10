@@ -24,6 +24,8 @@ by part.
 
 ![This output drawn on a TV: per-part columns by frequency (top left), the spectrogram (bottom left), every part's spectrum over time with the drum kit split out (right)](screenshots/in-use.png)
 
+bass kick yellow, bass drone orange, vocals white, kicks and hats greens, others purple
+
 ## Run it
 
 ```
